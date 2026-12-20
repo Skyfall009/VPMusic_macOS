@@ -4,6 +4,13 @@
 
 VPMusic plays music straight from a folder on your Mac. Choose a folder, click a song, and adjust the sound with a five band equalizer. VPMusic remembers your last folder and volume between sessions.
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/Player.jpg" width="48%" alt="VPMusic playing a track with the song list visible">
+  <img src="screenshots/Equalizer.jpg" width="48%" alt="VPMusic with the five band equalizer open above the song list">
+</p>
+
 ## Build and install
 
 You need macOS 12 or later and the Swift compiler included with Xcode or Apple’s Command Line Tools. The build script targets the processor in the Mac you build on.
